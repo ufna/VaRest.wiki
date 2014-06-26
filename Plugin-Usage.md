@@ -1,0 +1,41 @@
+## Key usage ideas
+
+To make a request you should make few steps:
+
+1. Create new request, set the Verb and Content Type **[required]**
+2. Bind events that will be called when request will be finished (OnComplete, OnFail)
+3. Set request parameters
+4. Process the request **[required]**
+
+
+### Request parameters
+
+Request parameters are set using **RequestJsonObj** object that can be accessed with **GetRequestObject()** function.
+
+If you're using _application/x-www-form-urlencoded_ content type, parameters will be serialized in percent-encoded url form, f.e.: mykey1=myval1&mykey2=mayval2&mykey3=.. , so avoid using any nested Json structs with this content type.
+
+In case of _application/json_ type json struct will be uses **as is** to be Json parameter.
+
+Any other content types currently are not supported.
+
+
+### Response data
+
+You can get the response data in two forms:
+
+1. As a FString using the **ResponseContent** public variable
+2. As a Json object using the **GetResponseObject()** function. Of course, the server should provide valid Json responce in this case, so you can check **bIsValidJsonResponse** public variable to be sure that responce was successfully decoded.
+
+
+### Parse Usage
+
+I've prepared helper class to handle communications with [Parse](https://parse.com) servers easier. If you want to use this feature, you should use the **UVaRestParseManager** class as Request object and process the request with special **ProcessParseURL()** function instead of default.
+
+Also, don't miss to auth the Parse! To make it work, you need to provide Parse Api Key and App Id to the plugin. Just make it once on game startup and then auth data will be included in all your Parse requests.
+
+![Parse Auth Example](ufna.ru/github/varest/varest_example_parse_auth.jpg)
+
+
+
+### Usage Examples
+I've prepared basic usage examples to show how to use the plugin:
