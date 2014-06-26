@@ -10,5 +10,5 @@ If you want to build the plugin from source code, and have no experience about i
 
 ### How To Use
 
-To get the key ideas and usage examples, check the [[Plugin Usage|Plugin-Usage]] article.
+To get the key ideas and usage examples check the [[Plugin Usage|Plugin-Usage]] article.
 
