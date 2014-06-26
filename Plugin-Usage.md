@@ -1,4 +1,4 @@
-## Key usage ideas
+# Key usage ideas
 
 To make a request you should make few steps:
 
@@ -27,15 +27,26 @@ You can get the response data in two forms:
 2. As a Json object using the **GetResponseObject()** function. Of course, the server should provide valid Json responce in this case, so you can check **bIsValidJsonResponse** public variable to be sure that responce was successfully decoded.
 
 
-### Parse Usage
+# Parse Usage
 
-I've prepared helper class to handle communications with [Parse](https://parse.com) servers easier. If you want to use this feature, you should use the **UVaRestParseManager** class as Request object and process the request with special **ProcessParseURL()** function instead of default.
+Plugin contains the helper class to make communications with [Parse](https://parse.com) servers easier to use. If you want to enable this feature, you should use the **UVaRestParseManager** class as Request object and process the request with special **ProcessParseURL()** function instead of default ones.
 
 Also, don't miss to auth the Parse! To make it work, you need to provide Parse Api Key and App Id to the plugin. Just make it once on game startup and then auth data will be included in all your Parse requests.
 
-![Parse Auth Example](ufna.ru/github/varest/varest_example_parse_auth.jpg)
+![Parse Auth Example](http://ufna.ru/github/varest/varest_example_parse_auth.jpg)
 
+# Usage Examples
 
+I've prepared basic usage examples to show how to use the plugin.
 
-### Usage Examples
-I've prepared basic usage examples to show how to use the plugin:
+### Simple GET Request
+
+![](http://ufna.ru/github/varest/varest_example_simpleget.jpg)
+
+### Parse User Login
+
+![](http://ufna.ru/github/varest/varest_example_parse_login.jpg)
+
+### Parse Analytics Custom Event
+
+![](http://ufna.ru/github/varest/varest_example_parse_analytics.jpg)
