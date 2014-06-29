@@ -27,6 +27,17 @@ You can get the response data in two forms:
 2. As a Json object using the **GetResponseObject()** function. Of course, the server should provide valid Json responce in this case, so you can check **bIsValidJsonResponse** public variable to be sure that responce was successfully decoded.
 
 
+### JsonValue wrapper and arrays
+
+**VaRestJsonValue** class is the fully functional wrapper around FJsonValue class and provides set of function to operate values despite their real nature.
+
+It's the way how you can construct (and read) non-uniform arrays:
+
+![Array Example](http://ufna.ru/github/varest/varest_example_json_arrays.jpg)
+
+If you're using uniform arrays or simple Json struct, it can be easier to use function that created to operate strict data types: FString, float, etc.
+
+
 # Parse Usage
 
 Plugin contains the helper class to make communications with [Parse](https://parse.com) servers easier to use. If you want to enable this feature, you should use the **UVaRestParseManager** class as Request object and process the request with special **ProcessParseURL()** function instead of default ones.
