@@ -29,13 +29,13 @@ You can get the response data in two forms:
 
 ### JsonValue wrapper and arrays
 
-**VaRestJsonValue** class is the fully functional wrapper around FJsonValue class and provides set of function to operate values despite their real nature.
+**VaRestJsonValue** class is the fully functional wrapper around FJsonValue struct and provides set of functions to operate json values despite their real nature.
 
-It's the way how you can construct (and read) non-uniform arrays:
+That's the way how you can construct (and read) non-uniform arrays:
 
 ![Array Example](http://ufna.ru/github/varest/varest_example_json_arrays.jpg)
 
-If you're using uniform arrays or simple Json struct, it can be easier to use function that created to operate strict data types: FString, float, etc.
+If you're using uniform arrays or simple Json struct, it can be easier to use function that created to operate strict data types: FString, float, etc. (see examples below)
 
 
 # Parse Usage
