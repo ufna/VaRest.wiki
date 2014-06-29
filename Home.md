@@ -12,3 +12,8 @@ If you want to build the plugin from source code, and have no experience about i
 
 To get the key ideas and usage examples check the [[Plugin Usage|Plugin-Usage]] article.
 
+### Additional notes
+
+Currently plugin supports almost all Engine built-in Json features. If you found that you can't handle some Json - write me, and I'll take a look what can I do to improve the plugin.
+
+**Attn.!** In case of arrays "value return" is used to return the function result.
