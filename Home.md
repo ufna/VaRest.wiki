@@ -1,6 +1,6 @@
 Welcome to the VaRest wiki!
 
-Lastest release: **[1.0-b3](https://github.com/ufna/VaRest/releases/tag/1.0-b3)**
+Lastest release: **[1.0-b4](https://github.com/ufna/VaRest/releases/tag/1.0-b4)**
 
 ### Installation notes
 
