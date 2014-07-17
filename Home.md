@@ -1,12 +1,12 @@
 Welcome to the VaRest wiki!
 
-Lastest release: **[1.0-rc5](https://github.com/ufna/VaRest/releases/tag/1.0-rc5)**
+Lastest release: **[1.1-rc6](https://github.com/ufna/VaRest/releases/tag/1.1-rc6)** (17 July 2014)
 
 ### Installation notes
 
-It's not necessary to download the code, setup the compilation, etc. if you want to use the plugin out of the box. You can just download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.0-b3) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
+Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.1-rc6) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
 
-If you want to build the plugin from source code, and have no experience about it, please check the official [Plugins](https://docs.unrealengine.com/latest/INT/Programming/Plugins/index.html) documentation or [An Introduction to UE4 Plugins](https://wiki.unrealengine.com/An_Introduction_to_UE4_Plugins) wiki article.
+Check the [[Game Project Setup|https://github.com/ufna/VaQuoleUI/wiki/Game-project-setup]] notes from VaQuoleUI plugin for the details (it's common plugin setup steps).
 
 ### How To Use
 
