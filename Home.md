@@ -6,7 +6,7 @@ Lastest release: **[1.1-rc6](https://github.com/ufna/VaRest/releases/tag/1.1-rc6
 
 Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.1-rc6) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
 
-Check the [[Game Project Setup|https://github.com/ufna/VaQuoleUI/wiki/Game-project-setup]] notes from VaQuoleUI plugin for the details (it's common plugin setup steps).
+Check the [[Game Project Setup|https://github.com/ufna/VaQuoleUI/wiki/Game-project-setup]] article of VaQuoleUI plugin to get detailed description how to install the plugin (it's a common plugin setup steps).
 
 ### How To Use
 
