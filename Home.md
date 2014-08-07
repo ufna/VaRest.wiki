@@ -1,7 +1,7 @@
 Welcome to the VaRest wiki!
 
 Lastest release: **[1.1-rc6](https://github.com/ufna/VaRest/releases/tag/1.1-rc6)** (17 July 2014)
-Built with: Unreal Engine 4.3.x
+Built with: ** Unreal Engine 4.3.x
 
 ### Installation notes
 
