@@ -4,7 +4,7 @@ Instructions below are written for **pre-compiled version** usage.
 
 If you want to build the plugin from source code, and have no experience about it, please check the official [Plugins](https://docs.unrealengine.com/latest/INT/Programming/Plugins/index.html) documentation or [An Introduction to UE4 Plugins](https://wiki.unrealengine.com/An_Introduction_to_UE4_Plugins) wiki article.
 
-**OR** you can follow this simple advice - just clone VaRest project into YOUR_PROJECT/Plugins/VaRestPlugin folder instead of downloading pre-compiled version and follow the futher instructions.
+**OR** you can follow this simple advice - just clone VaRest project into _YOUR_PROJECT/Plugins/VaRestPlugin_ folder instead of downloading pre-compiled version and follow the futher instructions.
 
 
 ### Install binaries
