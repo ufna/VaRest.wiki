@@ -1,11 +1,11 @@
 Welcome to the VaRest wiki!
 
-Lastest release: **[1.1-rc7](https://github.com/ufna/VaRest/releases/tag/1.1-rc7)** (21 November 2014)<br>
-Binaries compiled for: **Unreal Engine 4.6.0 Preview**
+Lastest release: **[1.1-rc7](https://github.com/ufna/VaRest/releases/tag/1.1-rc8)** (3 August 2015)<br>
+Binaries compiled for: **Unreal Engine 4.8.3**
 
 ### Installation notes
 
-Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.1-rc7) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
+Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.1-rc8) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
 
 Check the [[Plugin Installation|Plugin-Installation]] article to get detailed description how to install the plugin (it's a common plugin setup steps).
 
