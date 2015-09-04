@@ -1,7 +1,7 @@
 Welcome to the VaRest wiki!
 
 Lastest release: **[1.1-rc8](https://github.com/ufna/VaRest/releases/tag/1.1-rc8)** (3 August 2015)<br>
-Binaries compiled for: **Unreal Engine 4.8.3**
+Binaries compiled for: **Unreal Engine 4.8.3** (fully compatible with UE 4.9)
 
 ### Installation notes
 
