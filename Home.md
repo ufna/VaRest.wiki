@@ -24,4 +24,5 @@ Currently plugin supports almost all Engine built-in Json features. If you found
 There are two ways to enable connection to servers with untrusted certificates (that is blocked by default):
  1. Apply in your project code: _FCurlHttpManager::CurlRequestOptions.bVerifyPeer = false;_
  1. In the Project Settings dialog, look in the Engine - Network section for Libcurl Verify Peer checkbox. Try turning it off and see if it works.
+
 Btw on iOS its required to use trusted connection settings.
