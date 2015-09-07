@@ -18,3 +18,9 @@ To get the key ideas and usage examples check the [[Plugin Usage|Plugin-Usage]] 
 Currently plugin supports almost all Engine built-in Json features. If you found that you can't handle some Json - write me, and I'll take a look what can I do to improve the plugin.
 
 **Attn.!** In case of arrays "value return" is used to return the function result.
+
+### Self-signed certificates and http on Android
+
+There are two ways to enable connection to servers without trusted certificates (that is blocked by default):
+ 1. Apply in your project code: _FCurlHttpManager::CurlRequestOptions.bVerifyPeer = false;_
+ 1. In the Project Settings dialog, look in the Engine - Network section for Libcurl Verify Peer checkbox. Try turning it off and see if it works.
