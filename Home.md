@@ -9,6 +9,16 @@ Download the binaries from [latest release](https://github.com/ufna/VaRest/relea
 
 Check the [[Plugin Installation|Plugin-Installation]] article to get detailed description how to install the plugin (it's a common plugin setup steps).
 
+### Supported plarforms
+
+Plugin was tested and proved to work on following platforms:
+* Windows
+* Mac (OSX)
+* Linux
+* HTML5
+* iOS
+* Android
+
 ### How To Use
 
 To get the key ideas and usage examples check the [[Plugin Usage|Plugin-Usage]] article.
