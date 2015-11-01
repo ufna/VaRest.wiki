@@ -1,8 +1,8 @@
 Welcome to the VaRest wiki!
 
-Lastest release: **[1.1-r11](https://github.com/ufna/VaRest/releases/tag/1.1-r11)** (1 November 2015)<br>
-Binaries compiled for: **Unreal Engine 4.9.2**<br>
-Supported engine versions: **UE 4.7-4.10**
+* Lastest release: **[1.1-r11](https://github.com/ufna/VaRest/releases/tag/1.1-r11)** (1 November 2015)
+* Binaries compiled for: **Unreal Engine 4.9.2**
+* Supported engine versions: **UE 4.7-4.10**
 
 ### Installation notes
 
