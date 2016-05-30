@@ -38,7 +38,7 @@ There are few ways to enable connection to servers with untrusted certificates (
 
 ### Non-trusted connections (http) on iOS
 
-Thanks to Joe Conley with this how-to.
+Thanks to **Joe Conley** with this how-to.
 
 _It's not the easiest to use interface, but in the Project Settings' iOS section, there is a section for "Additonal Plist Data", and one of the things you can add there are "NSExceptionDomains" which allow you to specify which sites you want to allow insecure (non-Https) connections to on iOS. You have to add it in the XML plist format, and the editing experience is not great, but it's possible._
 
