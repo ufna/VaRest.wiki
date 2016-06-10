@@ -1,8 +1,8 @@
 Welcome to the VaRest wiki!
 
-* Lastest release: **[1.1-r12](https://github.com/ufna/VaRest/releases/tag/v1.1-r12)** (5 December 2015)
-* Binaries compiled for: **Unreal Engine 4.10.0**
-* Supported engine versions: **UE 4.7-4.10**
+* Lastest release: **[1.1-r13](https://github.com/ufna/VaRest/releases/tag/v1.1-r13)** (3 May 2016)
+* **Unreal Marketplace**: [https://www.unrealengine.com/marketplace/varest-plugin](https://www.unrealengine.com/marketplace/varest-plugin)
+* Supported engine versions: **UE 4.11-4.12**
 
 ### Installation notes
 
