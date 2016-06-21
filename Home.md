@@ -6,7 +6,7 @@ Welcome to the VaRest wiki!
 
 ### Installation notes
 
-Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/tag/1.1-r12) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
+Download the binaries from [latest release](https://github.com/ufna/VaRest/releases/) and extract them to your project's home directory. Don't miss to [turn on the plugin](http://gyazo.com/50a85c23f4c1ca2bbb5f481fcef3cbde).
 
 Check the [[Plugin Installation|Plugin-Installation]] article to get detailed description how to install the plugin (it's a common plugin setup steps).
 
