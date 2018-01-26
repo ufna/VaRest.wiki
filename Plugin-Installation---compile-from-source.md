@@ -18,5 +18,5 @@ c.	Empty the contents of the folder.
 a.	Create the following folder: 
 C:\Program Files\Epic Games\UE_4.18\Engine\Plugins\Marketplace\VaRestPlugin
 2)	Copy the contents of ~\Unreal Projects\varestBuild\Plugins\Varest-develop to the empty folder
-3)	Open unreal and you can now enjoy the newest build of the plugin.
-4)     Delete the project you created earlier ~\Unreal Projects\varestBuild
+3)	Open unreal and you can now enjoy the newest build of the plugin. 
+4)      Delete the project you created earlier ~\Unreal Projects\varestBuild to keep things tidy.
